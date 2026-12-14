@@ -38,6 +38,16 @@
         "Monitoring",
         "Temperature & Humidity"
       ]
+    },
+    {
+      "id": "e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+      "name": "Offsite Backup",
+      "category": "Utility",
+      "location": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+      "description": "Periodically creates a full hub backup and pushes it offsite to a GitHub repo and/or an HTTP endpoint",
+      "tags": [
+        "Tools & Utilities"
+      ]
     }
   ]
 }
