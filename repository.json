@@ -44,7 +44,8 @@
       "name": "Offsite Backup",
       "category": "Utility",
       "location": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
-      "description": "Periodically creates a full hub backup and pushes it offsite to a GitHub repo and/or an HTTP endpoint",
+      "description": "Periodically creates a full hub backup and pushes it to a GitHub repo and/or an HTTP endpoint.",
+      "descriptive": "",
       "tags": [
         "Tools & Utilities"
       ]
